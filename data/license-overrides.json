@@ -259,5 +259,11 @@
     "url": "https://github.com/Construction-Chat/construction-field-templates/blob/main/LICENSE",
     "note": "The LICENSE file is a short notice pointing to the CC BY 4.0 legal code, with attribution to construction.chat; it is not the full licence text.",
     "checked": "2026-12-09"
+  },
+  "workgrade-construction-v1": {
+    "license": "CC BY 4.0",
+    "url": "https://github.com/WorkgradeAI/workgrade-benchmarks/blob/main/LICENSE-DATASET",
+    "note": "CC BY 4.0 covers the 18 construction cases and MIT covers the code. The dataset notice specifies attribution to Workgrade Benchmarks and includes guidance on model training.",
+    "checked": "2026-12-14"
   }
 }
