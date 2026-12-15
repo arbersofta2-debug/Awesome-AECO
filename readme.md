@@ -370,6 +370,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Helps Rhino users update 2D drawings and layout documentation as their 3D models change from schematic design through construction documentation.
   *Website: [chihyu-tsai.com](https://chihyu-tsai.com/loopflow/) · GitHub: [ChihyuTsai-Oli/LoopFlow](https://github.com/ChihyuTsai-Oli/LoopFlow)*
 
+- **Pinup Preflight**
+  Pinup Preflight checks architectural PDFs for incorrect sheet sizes, small labels, low-resolution images and fonts that aren’t embedded. It compares two exports in your browser so you can see which sheets still need review before printing.
+  *Website: [skygao01.github.io](https://skygao01.github.io/pinup-preflight/Pinup-Preflight.html) · GitHub: [SkyGao01/pinup-preflight](https://github.com/SkyGao01/pinup-preflight)*
+
 ## Revit Plugins & Extensions
 
 - **pyRevit**
