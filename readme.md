@@ -1312,6 +1312,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Browser-based tool for construction estimators that compares required bid addenda with supplier quote logs by proposal and trade. It flags missing confirmations and quantity discrepancies and prepares individual follow-up drafts.
   *Website: [bid-revision-check.mkl.chatgpt.site](https://bid-revision-check.mkl.chatgpt.site/)*
 
+- **Planispan**
+  Measures lengths and areas with cutouts on PDF plans, counts symbols, compares revisions and exports quantity takeoffs to spreadsheets.
+  *Website: [planispan.github.io](https://planispan.github.io/planispan/) · GitHub: [planispan/planispan](https://github.com/planispan/planispan)*
+
 ## Sample Models & Datasets
 
 - **buildingSMART Certification Datasets**
