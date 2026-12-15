@@ -232,6 +232,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Compares two CSV inventories by independent authoring keys to flag changed or duplicate IFC GlobalIds and elements listed in only one revision. It runs locally in a browser and reports row positions for review, without reading IFC geometry.
   *Website: [kit.chcbz.net](https://kit.chcbz.net/tools/ifc-revision-globalid-inventory-review/) · GitHub: [chcbz/kit](https://github.com/chcbz/kit)*
 
+- **Project Viewer & Organizer**
+  Read-only, offline viewer for whole project folders that shows IFC models (federation, storeys, sections, walk and fly navigation, clash detection with BCF 2.1 export, quantities), DWG/DXF drawings, PDF, Word and Excel files in one window, as a desktop app for Windows, macOS and Linux and as an offline web app for tablets. Licensed GPL-3.0.
+  *Website: [project-viewer-organizer.github.io](https://project-viewer-organizer.github.io/project-viewer/) · GitHub: [project-viewer-organizer/project-viewer](https://github.com/project-viewer-organizer/project-viewer)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
