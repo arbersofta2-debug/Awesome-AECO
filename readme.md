@@ -826,6 +826,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Independent comparisons of field-service management software for trade shops, including features and modeled true cost.
   *Website: [fieldservicescout.com](https://www.fieldservicescout.com/)*
 
+- **Clearance Desk WSIB Clearance Expiry Checker**
+  Clearance Desk's free browser tool helps Ontario facility and property teams compare a contractor's WSIB clearance expiry date with the scheduled end of work. The separate paid workspace is in prelaunch.
+  *Website: [getclearancedesk.com](https://getclearancedesk.com/wsib-clearance-expiry-check)*
+
 ## Generative Design
 
 - **Anton**
