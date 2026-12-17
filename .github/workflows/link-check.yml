@@ -21,6 +21,7 @@ jobs:
             --no-progress --max-retries 2 --accept 200,429
             --exclude '^https://avoindata\.suomi\.fi/'
             --exclude '^https://awesomeaeco\.substack\.com/'
+            --exclude '^https://www\.repository\.cam\.ac\.uk/'
             --exclude '^https://x\.com/Awesome_AECO'
             readme.md contributing.md
           fail: true
