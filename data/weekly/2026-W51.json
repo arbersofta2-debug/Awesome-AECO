@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-17T12:54:48Z",
+ "generated_at": "2026-12-17T13:06:19Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -69,6 +69,12 @@
    "stars": 0,
    "archived": false
   },
+  "aecxonomy": {
+   "name": "aecxonomy",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 1,
+   "archived": false
+  },
   "aequilibrae": {
    "name": "AequilibraE",
    "category": "Simulation & Analysis",
@@ -85,6 +91,12 @@
    "name": "AI Archi-Tec Studio",
    "category": "AI & Automation for AECO",
    "stars": 7,
+   "archived": false
+  },
+  "allplan-mcp-server": {
+   "name": "Allplan MCP Server",
+   "category": "AI & Automation for AECO",
+   "stars": 0,
    "archived": false
   },
   "alsaba-cloud-boq-pricing": {
@@ -283,6 +295,12 @@
    "name": "BIMsurfer",
    "category": "BIM (Building Information Modeling)",
    "stars": 430,
+   "archived": false
+  },
+  "bimtunnel-mcp-suite": {
+   "name": "BIMTunnel MCP Suite",
+   "category": "AI & Automation for AECO",
+   "stars": 0,
    "archived": false
   },
   "bimwright": {
@@ -603,6 +621,12 @@
    "stars": 467,
    "archived": false
   },
+  "dynollama": {
+   "name": "dynOllama",
+   "category": "AI & Automation for AECO",
+   "stars": 0,
+   "archived": false
+  },
   "eclipse-volttron": {
    "name": "Eclipse VOLTTRON",
    "category": "IoT & Smart Buildings",
@@ -708,7 +732,7 @@
   "freecad": {
    "name": "FreeCAD",
    "category": "CAD (Computer-Aided Design)",
-   "stars": 36652,
+   "stars": 36653,
    "archived": false
   },
   "freecad-ai": {
@@ -858,7 +882,7 @@
   "home-assistant": {
    "name": "Home Assistant",
    "category": "IoT & Smart Buildings",
-   "stars": 92954,
+   "stars": 92955,
    "archived": false
   },
   "honeybee-energy": {
@@ -1026,7 +1050,7 @@
   "ifcopenshell": {
    "name": "IfcOpenShell",
    "category": "BIM (Building Information Modeling)",
-   "stars": 3074,
+   "stars": 3075,
    "archived": false
   },
   "ifcopenshell-mcp": {
@@ -1227,6 +1251,12 @@
    "stars": 2,
    "archived": false
   },
+  "mutinybim": {
+   "name": "mutinybim",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 180,
+   "archived": false
+  },
   "navisworks-add-in-manager": {
    "name": "Navisworks Add-in Manager",
    "category": "Revit Plugins & Extensions",
@@ -1303,6 +1333,12 @@
    "name": "open62541",
    "category": "IoT & Smart Buildings",
    "stars": 3310,
+   "archived": false
+  },
+  "openbimstudio": {
+   "name": "openBIMstudio",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 12,
    "archived": false
   },
   "opencad-sketchup-viewer": {
@@ -1633,6 +1669,12 @@
    "name": "RayCAD",
    "category": "Revit Plugins & Extensions",
    "stars": null,
+   "archived": false
+  },
+  "rcc4all": {
+   "name": "RCC4All",
+   "category": "BIM (Building Information Modeling)",
+   "stars": 5,
    "archived": false
   },
   "revit-add-in-manager": {
