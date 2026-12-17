@@ -236,6 +236,22 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Read-only, offline viewer for whole project folders that shows IFC models (federation, storeys, sections, walk and fly navigation, clash detection with BCF 2.1 export, quantities), DWG/DXF drawings, PDF, Word and Excel files in one window, as a desktop app for Windows, macOS and Linux and as an offline web app for tablets. Licensed GPL-3.0.
   *Website: [project-viewer-organizer.github.io](https://project-viewer-organizer.github.io/project-viewer/) · GitHub: [project-viewer-organizer/project-viewer](https://github.com/project-viewer-organizer/project-viewer)*
 
+- **aecxonomy**
+  Open SKOS taxonomy for architecture, engineering, construction and operations (AECO) with 1,118 concepts in 16 branches, US/UK labels, 5W1H routing tags for AI agents, SHACL checks, and opt-in links to IFC 4.3, BOT, Brick, RealEstateCore, Uniclass and Wikidata.
+  *Website: [aecoware.github.io](https://aecoware.github.io/aecxonomy/) · GitHub: [Aecoware/aecxonomy](https://github.com/Aecoware/aecxonomy)*
+
+- **mutinybim**
+  Open-source building model engine with a shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together.
+  *Website: [mutinybim.com](https://mutinybim.com/) · GitHub: [permitzip/mutinybim](https://github.com/permitzip/mutinybim)*
+
+- **RCC4All**
+  Open-source platform from TU Wien for checking IFC-based BIM models against regulatory and technical requirements.
+  *GitHub: [Digital-Building-Process-TU-Wien/rcc4all](https://github.com/Digital-Building-Process-TU-Wien/rcc4all)*
+
+- **openBIMstudio**
+  Open, local-first BIM workspace that runs in a browser or desktop app for IFC and DWG/DXF modeling, clash detection, sheets, and PDF issue without uploading files.
+  *Website: [openbimstudio.amdghedy.workers.dev](https://openbimstudio.amdghedy.workers.dev/) · GitHub: [amdghedy/openBIMstudio](https://github.com/amdghedy/openBIMstudio)*
+
 ## CAD (Computer-Aided Design)
 
 - **FreeCAD**
@@ -979,6 +995,18 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
 - **CADground**
   Open-source 3D agent harness for real-world scans of buildings and infrastructure. Gives AI agents a virtual drone and tools to inspect scans, take measurements and reconstruct editable CAD geometry.
   *GitHub: [flatlogic/cadground](https://github.com/flatlogic/cadground)*
+
+- **dynOllama**
+  Local AI for Dynamo providing ZeroTouch nodes for Ollama language and vision models and ComfyUI workflows offline.
+  *GitHub: [mdcnstrct/dynOllama](https://github.com/mdcnstrct/dynOllama)*
+
+- **BIMTunnel MCP Suite**
+  Windows suite connecting Revit, Navisworks, AutoCAD, Civil 3D, Structural Detailing (ASD), and SYNCHRO 4D Pro to AI via 1,043 MCP tools, Python/C# skills, and a 3D web viewer.
+  *Website: [bimtunnel.github.io](https://bimtunnel.github.io/) · GitHub: [BIMTunnel/bimtunnel.github.io](https://github.com/BIMTunnel/bimtunnel.github.io)*
+
+- **Allplan MCP Server**
+  .NET 8 Model Context Protocol server exposing 2D CAD/BIM drawing tools based on Czech ČSN 01 3420 and ČSN 01 3406 standards for Allplan Engineering 2018 via PythonParts IPC, with a DXF fallback.
+  *GitHub: [salviadivinorum/AllplanMcpServer](https://github.com/salviadivinorum/AllplanMcpServer)*
 
 ## Digital Twins
 
