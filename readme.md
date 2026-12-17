@@ -976,6 +976,10 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   MIT-licensed Windows desktop app for the AI Archi-Tec architecture platform. Connects AI to live Rhino, Grasshopper, AutoCAD and Revit documents for inspection, supported edits and exports, including selected-plan transfers from AutoCAD to Rhino.
   *Website: [ai-arch.ir](https://ai-arch.ir/home) · GitHub: [MrHs6/ai-architec-studio](https://github.com/MrHs6/ai-architec-studio)*
 
+- **CADground**
+  Open-source 3D agent harness for real-world scans of buildings and infrastructure. Gives AI agents a virtual drone and tools to inspect scans, take measurements and reconstruct editable CAD geometry.
+  *GitHub: [flatlogic/cadground](https://github.com/flatlogic/cadground)*
+
 ## Digital Twins
 
 - **iTwin.js**
