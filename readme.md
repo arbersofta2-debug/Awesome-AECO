@@ -1304,10 +1304,6 @@ AECO stands for Architecture, Engineering, Construction, and Operations. It refe
   Open-source CLI for IFC quantity takeoff with pluggable cost classification mappings including UniFormat, MasterFormat, NRM, and OmniClass.
   *GitHub: [aec-platform/qto](https://github.com/aec-platform/qto)*
 
-- **Trade BOM Normalizer**
-  Browser-based tool that normalises contractor material takeoff spreadsheets (CSV/TSV with mixed trade units) into clean quote lines with pack rounding and waste factors for electrical, low-voltage and HVAC work, with ERP import templates. Files are not uploaded.
-  *Website: [cincinnatus-management.github.io](https://cincinnatus-management.github.io/trade-bom-normalizer/) · GitHub: [cincinnatus-management/trade-bom-normalizer](https://github.com/cincinnatus-management/trade-bom-normalizer)*
-
 - **Craft Quantities**
   Free browser-based construction quantity takeoffs with cited formulas, from whole-job bill of materials to quote checking; it publishes no prices. The linked repository holds only the underlying open data (CC BY 4.0).
   *Website: [craftquantities.com](https://craftquantities.com/) · GitHub: [Axelima/craftquantities-open-data](https://github.com/Axelima/craftquantities-open-data)*

@@ -9,6 +9,10 @@ permissions:
   issues: write
   pull-requests: write
 
+concurrency:
+  group: suggest-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
 jobs:
   suggest-to-pr:
     if: contains(github.event.issue.labels.*.name, 'suggestion')
