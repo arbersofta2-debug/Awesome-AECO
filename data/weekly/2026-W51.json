@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "week": "2026-W51",
- "generated_at": "2026-12-17T12:50:11Z",
+ "generated_at": "2026-12-17T12:54:48Z",
  "entries": {
   "3d-city-database": {
    "name": "3D City Database",
@@ -306,7 +306,7 @@
   "bonsai-formerly-blenderbim": {
    "name": "Bonsai (formerly BlenderBIM)",
    "category": "Parametric & Computational Design",
-   "stars": 3074,
+   "stars": 3075,
    "archived": false
   },
   "bowerbird": {
@@ -750,7 +750,7 @@
   "gdal": {
    "name": "GDAL",
    "category": "GIS & Mapping",
-   "stars": 6214,
+   "stars": 6215,
    "archived": false
   },
   "geoeq": {
@@ -1014,7 +1014,7 @@
   "ifclite": {
    "name": "IFClite",
    "category": "BIM (Building Information Modeling)",
-   "stars": 528,
+   "stars": 529,
    "archived": false
   },
   "ifcmcp": {
@@ -1374,7 +1374,7 @@
   "openproject": {
    "name": "OpenProject",
    "category": "Project Management & Scheduling",
-   "stars": 18395,
+   "stars": 18396,
    "archived": false
   },
   "openquake-engine": {
@@ -1903,12 +1903,6 @@
    "name": "ThingsBoard",
    "category": "IoT & Smart Buildings",
    "stars": 22801,
-   "archived": false
-  },
-  "trade-bom-normalizer": {
-   "name": "Trade BOM Normalizer",
-   "category": "Cost Estimation & Quantity Takeoff",
-   "stars": 0,
    "archived": false
   },
   "truedraft-cad": {
