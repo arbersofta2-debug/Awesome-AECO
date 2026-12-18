@@ -1,22 +1,30 @@
 # Awesome AECO — Weekly Movers & Shakers
 
-*Generated: `2026-12-17T13:06:19Z` · Entries: **343** · GitHub Repos: **299** · Categories: **16***
+*Generated: `2026-12-18T16:24:57Z` · Entries: **344** · GitHub Repos: **300** · Categories: **16***
 
 ## Fastest-Growing Repositories
 
-1. **[IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell)** (`+1` stars → `3,075` total) — *BIM (Building Information Modeling)* · C++ · LGPL-3.0
-   Open-source toolkit and geometry engine for BuildingSMART IFC files. Enables reading, writing, and modifying BIM models via a C++ library and Python API.
-2. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+1` stars → `36,653` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
-   Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
-3. **[Home Assistant](https://github.com/home-assistant/core)** (`+1` stars → `92,955` total) — *IoT & Smart Buildings* · Python · Apache-2.0
+1. **[Pascal Editor](https://github.com/pascalorg/editor)** (`+67` stars → `26,335` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+   Open-source, local-first 3D building editor built with React Three Fiber and WebGPU. Runs in the browser or from the CLI, and connects AI agents through MCP.
+2. **[Home Assistant](https://github.com/home-assistant/core)** (`+49` stars → `93,004` total) — *IoT & Smart Buildings* · Python · Apache-2.0
    Platform for smart home automation and IoT device integration with a focus on local control and privacy.
+3. **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** (`+38` stars → `36,691` total) — *CAD (Computer-Aided Design)* · C++ · LGPL-2.1
+   Free, open-source parametric 3D CAD modeler with a modular architecture. Includes an Arch Workbench for BIM and supports exporting to IFC, DWG, and STEP.
+4. **[OpenProject](https://github.com/opf/openproject)** (`+23` stars → `18,419` total) — *Project Management & Scheduling* · Ruby · GPL-3.0
+   Collaborative project management tool with Gantt charts, Agile workflows, and BIM integration.
+5. **[CadQuery](https://github.com/CadQuery/cadquery)** (`+18` stars → `6,335` total) — *CAD (Computer-Aided Design)* · Python · —
+   Python-based parametric CAD scripting framework for mechanical and architectural design.
+6. **[ArchLang](https://github.com/ChanMeng666/archlang)** (`+18` stars → `443` total) — *CAD (Computer-Aided Design)* · TypeScript · MIT
+   Open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG, DXF and PDF with linting and geometric validation, and reads a plan back as rooms, areas, adjacency and an access graph without rendering an image.
+7. **[OpenSCAD](https://github.com/openscad/openscad)** (`+17` stars → `10,936` total) — *CAD (Computer-Aided Design)* · C++ · —
+   "The Programmer's Solid 3D CAD Modeller." Users create 3D models by writing scripts that define primitives and boolean operations.
+8. **[CADground](https://github.com/flatlogic/cadground)** (`+17` stars → `187` total) — *AI & Automation for AECO* · TypeScript · GPL-3.0
+   Open-source 3D agent harness for real-world scans of buildings and infrastructure. Gives AI agents a virtual drone and tools to inspect scans, take measurements and reconstruct editable CAD geometry.
+9. **[Open CAD Studio](https://github.com/HakanSeven12/OpenCADStudio)** (`+12` stars → `4,650` total) — *CAD (Computer-Aided Design)* · Rust · GPL-3.0
+   Open-source 2D drafting and 3D modeling application for desktop and web, built with Rust, with DWG and DXF support.
+10. **[LibreCAD](https://github.com/LibreCAD/LibreCAD)** (`+9` stars → `6,710` total) — *CAD (Computer-Aided Design)* · C++ · —
+   Open-source 2D CAD drawing tool based on QCAD's community edition. Provides a cross-platform GUI for drafting with DXF/DWG support.
 
 ## Newly Added Entries
 
-- **[aecxonomy](https://github.com/Aecoware/aecxonomy)** (*BIM (Building Information Modeling)*): Open SKOS taxonomy for architecture, engineering, construction and operations (AECO) with 1,118 concepts in 16 branches, US/UK labels, 5W1H routing tags for AI agents, SHACL checks, and opt-in links to IFC 4.3, BOT, Brick, RealEstateCore, Uniclass and Wikidata.
-- **[mutinybim](https://github.com/permitzip/mutinybim)** (*BIM (Building Information Modeling)*): Open-source building model engine with a shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together.
-- **[RCC4All](https://github.com/Digital-Building-Process-TU-Wien/rcc4all)** (*BIM (Building Information Modeling)*): Open-source platform from TU Wien for checking IFC-based BIM models against regulatory and technical requirements.
-- **[openBIMstudio](https://github.com/amdghedy/openBIMstudio)** (*BIM (Building Information Modeling)*): Open, local-first BIM workspace that runs in a browser or desktop app for IFC and DWG/DXF modeling, clash detection, sheets, and PDF issue without uploading files.
-- **[dynOllama](https://github.com/mdcnstrct/dynOllama)** (*AI & Automation for AECO*): Local AI for Dynamo providing ZeroTouch nodes for Ollama language and vision models and ComfyUI workflows offline.
-- **[BIMTunnel MCP Suite](https://github.com/BIMTunnel/bimtunnel.github.io)** (*AI & Automation for AECO*): Windows suite connecting Revit, Navisworks, AutoCAD, Civil 3D, Structural Detailing (ASD), and SYNCHRO 4D Pro to AI via 1,043 MCP tools, Python/C# skills, and a 3D web viewer.
-- **[Allplan MCP Server](https://github.com/salviadivinorum/AllplanMcpServer)** (*AI & Automation for AECO*): .NET 8 Model Context Protocol server exposing 2D CAD/BIM drawing tools based on Czech ČSN 01 3420 and ČSN 01 3406 standards for Allplan Engineering 2018 via PythonParts IPC, with a DXF fallback.
+- **[IfcMCP (IfcOpenShell)](https://github.com/IfcOpenShell/IfcOpenShell/tree/HEAD/src/ifcmcp)** (*AI & Automation for AECO*): Official IfcOpenShell MCP server and Python library (`ifcmcp`) wrapping `IfcQuery` and `IfcEdit` with an in-memory IFC model across tool calls so AI assistants can query and edit IFC files without intermediate file I/O.
